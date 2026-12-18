@@ -1,0 +1,9 @@
+Ticket No: 5002
+Passenger: masab
+Route: Pak Secretariat to Saddar
+Bus: MB-102     Departs: 09:00
+Date: 16-12-2026
+Seats: C5, C6
+Number of seats: 2
+Total fare: Rs 60
+Status: Active

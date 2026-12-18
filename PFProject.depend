@@ -1,11 +1,14 @@
 # depslib dependency file v1.0
-1797181650 source:g:\masab\pfproject\main.cpp
+1797414893 source:g:\masab\pfproject\main.cpp
 	<SFML/Graphics.hpp>
 	<iostream>
 	<string>
 	<fstream>
 	<sstream>
 	<cstdlib>
+	<stdexcept>
+	<ctime>
+	<iomanip>
 
 1688071491 c:\sfml-2.6.0\include\sfml\graphics.hpp
 	<SFML/Window.hpp>

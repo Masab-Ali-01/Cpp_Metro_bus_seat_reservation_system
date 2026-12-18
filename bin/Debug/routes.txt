@@ -1,0 +1,8 @@
+1,Raja Bazar to sadar,08:00,MB-104,40,50
+2,Pak Secretariat to Saddar,09:00,MB-102,40,30
+3,Saddar to Faizabad,10:30,MB-103,40,25
+4,Faizabad to Saddar,12:00,MB-104,40,25
+5,Saddar to Pak Secretariat,17:00,MB-105,40,30
+6,Zia Masjid to Shaheen chowk,06:50,MB-106,40,100
+7,Khanna Pul to Shaheen Chowk,07:00,FR-111,40,120
+8,islamabad to lahore,09:00,FR-121,40,4000
